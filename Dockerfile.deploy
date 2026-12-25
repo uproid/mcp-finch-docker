@@ -28,7 +28,7 @@ WORKDIR /www
 COPY --from=build /www/build/bundle/bin/app /www/lib/mcpserver.app
 COPY --from=build /www/build/bundle/lib /www/lib/
 COPY --from=build /www/public /www/public
-COPY ./migrate_sqlite /www/migrate_sqlite
+COPY ./migrate_sqlite /www/lib/migrate_sqlite
 COPY --from=build /www/database /www/database
 
 RUN chmod -R a+rxw /www/
