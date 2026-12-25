@@ -35,7 +35,7 @@ RUN chmod -R a+rxw /www/
 RUN { \
   echo '#!/bin/sh'; \
   echo 'ls /www/lib/ &'; \
-  echo '/www/lib/mcpserver.app'; \
+  echo '/www/lib/mcpserver.app migrate:sqlite --init'; \
 } > /start.sh && chmod +x /start.sh
 
 EXPOSE 80
