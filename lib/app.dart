@@ -20,7 +20,7 @@ FinchConfigs configs = FinchConfigs(
     enable: true,
     filePath: './database/database.sqlite.db',
   ),
-  pathMigrationMySQL: './migrate_sqlite',
+  pathMigrationSQLite: './migrate_sqlite',
 );
 
 final app = FinchApp(configs: configs);
